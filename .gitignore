@@ -1,0 +1,52 @@
+# build output
+build/
+out/
+cmake-build-*/
+CMakeUserPresets.json
+
+# binaries
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.o
+*.obj
+*.pdb
+*.ilk
+*.exp
+
+# debug and profiling artifacts
+core
+core.*
+*.core
+vgcore.*
+*.dmp
+callgrind.out.*
+massif.out.*
+cachegrind.out.*
+perf.data
+perf.data.old
+heaptrack.*
+*.run
+*.idx
+
+# sanitizer and analyzer output
+*.asan
+*.tsan
+*.ubsan
+scan-build-results/
+
+# editors
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# ebook build
+*.html
+*.pdf
+*.epub
+chapters-html.txt
+linkchecker-*.txt
